@@ -7,4 +7,4 @@ The bits of code that make up the animal list as seen on the classification inte
 - `app/lib/characteristics.coffee` - Initializes characteristics.
 - `app/lib/en-us.coffee` - Contains all text labels and descriptions for species, filters, and characteristics. Look under `differences`, `animals`, `characteristics`, and `characteristicValues`.
 - `css/animal_*.styl` - Defines which thumbnail images to use in difference situations.
-- `css/subject_viewer.styl - Line 362 starts where the icons for the characteristic values are defined.
+- `css/subject_viewer.styl` - Line 362 starts where the icons for the characteristic values are defined.
